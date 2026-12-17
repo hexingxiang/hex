@@ -1,16 +1,16 @@
-# 贺星翔 · FDE工程师
+# 贺星翔 · AI 测试开发工程师
 
 13671106284 · hexingxiang2001@163.com · 上海 · 25 岁  
-目标：FDE工程师 / Forward Deployed Engineer / AI 落地  
-现职：滴滴 · 国际化金融 · 全栈工程师 · 巴西 KYC
+目标：AI 测试开发 / 质量工程（AI for Test + Test for AI）  
+现职：滴滴 · 国际化金融 · 测试开发工程师 · 巴西 KYC
 
-面向真实业务约束做 AI 落地（Echo + Delta）：滴滴全栈交付 Skill 测试工作流（黄金集 / Loop / MidScene+Artemis）；快手任 **Agent 评测工程师**，把排障 / 素材 Agent 评到可嵌生产；覆盖金融 KYC 强合规场景。
+面向 AI 测试开发：滴滴交付 Skill 用例生成 + **Artemis / Skydive 端到端全自动化**（黄金集 / Loop / MidScene）；快手任 **Agent 评测工程师**，把排障 / 素材 Agent 评到可嵌生产；覆盖金融 KYC 强合规可测性。
 
 ## 工作经历
 
-### 滴滴 · 国际化金融 · 全栈工程师｜2026.03 — 至今
+### 滴滴 · 国际化金融 · 测试开发工程师｜2026.03 — 至今
 - **KYC**：对齐巴西监管与真实核验路径（证件/活体、驳回补件、人工复核）；覆盖通过/拒绝/复核分支，规则变化落到可测可回归链路。
-- **全栈落地**：端到端交付 Skill 工作流：UI/PRD/技术方案上传 → 用例与自动化 Case 生成 → 黄金集 / Loop / 质量评测 → 知识库；MidScene + Artemis 全自动 UI 执行。
+- **AI 测开**：Skill 工作流：UI/PRD/技术方案 → 用例与自动化 Case（黄金集 / Loop / 质量评测）→ 知识库；**Artemis + Skydive** 打通端到端全自动执行。
 
 ### 快手 · 增长工程研发部 · Agent 评测工程师｜2023.07 — 2026.02 · 北京
 - **Agent 评测**：主责排障 Agent / 素材评测 Agent 的效果评测与生产嵌入（任务成功率、误拦/漏拦、边界 case）；召回 **1000+**，回传异常 **300+**。
@@ -25,20 +25,22 @@
 ## 项目经历
 
 ### 滴滴 · Skill 驱动的测试工作流重塑｜2026.03 — 至今
-- **输入与生成**：解析 UI / PRD / 技术方案等多模态资产，Skill 自动生成测试用例与自动化 Case，并按业务对象沉淀知识库。
-- **评测闭环**：构建黄金集，Loop 迭代 Case 质量（覆盖率、可执行性、误报漏报）；输出可回归的评测报告。
-- **自动执行**：基于 **MidScene** + **Artemis** 做 AI UI 自动化，打通「生成 → 评测 → 执行 → 回流」，支撑 KYC 通过/拒绝/复核分支回归。
+- **生成与评测**：解析 UI / PRD / 技术方案，Skill 生成用例与自动化 Case；黄金集 + Loop 迭代（覆盖率、可执行性、误报漏报）并沉淀知识库。
+
+### 滴滴 · Artemis + Skydive 端到端全自动化｜2026.03 — 至今
+- **Artemis**：承接 Skill / MidScene 产出的 UI Case，做视觉驱动自动执行，覆盖 KYC 通过/拒绝/复核等关键路径。
+- **Skydive**：编排端到端全自动流水线（触发 → 执行 → 断言 → 报告回流），把「生成 Case → 自动跑通 → 失败归因」闭环，降低人工回归成本。
 
 ### 广告投放平台 · Agent 评测（排障 + 素材 Agent，主 S）｜2024.03 — 2026.02
-- **排障 Agent**：BGE / FAISS + BM25 + 图库拓扑构建 GraphRAG 助手；定义召回准确、根因命中、可操作性等评测维度并嵌生产（召回 **1000+**，回传异常 **300+**）。
-- **素材 Agent**：Qwen 多模态素材评测 Agent；建风险标签黄金集与误拦/漏拦指标；约 **¥0.01**/条，日处理 **1000+**，日均拦截风险 **100+**。
+- **排障 Agent**：BGE / FAISS + BM25 + 图库拓扑 GraphRAG；评测召回准确 / 根因命中并嵌生产（召回 **1000+**，回传异常 **300+**）。
+- **素材 Agent**：Qwen 多模态评测；风险标签黄金集与误拦/漏拦指标；约 **¥0.01**/条，日处理 **1000+**，日均拦截风险 **100+**。
 
 ### 2024 新春锦鲤 · 高并发与韧性验证｜2023.11 — 2024.02
-- **压测与止血**：数据构造降人力约 **70%**；百万 QPS 下定位接口抖动（50ms→800ms / 成功率 65%）并 Trace 止血；逃生与故障注入演练。
+- 数据构造降人力约 **70%**；百万 QPS 下定位接口抖动并 Trace 止血；逃生与故障注入演练；上线 **0 故障 / 0 资损**。
 
 ## 专业技能
-- **FDE 落地**：需求澄清 → POC → 生产嵌入；Skill / Agent 编排；黄金集 / Loop / Eval；MidScene + Artemis
-- **Agent 评测**：排障 / 素材 Agent 评测集与指标；GraphRAG（BGE/FAISS/BM25/图）；Qwen 多模态；LangChain / Coze / Dify；了解 MCP
+- **AI 测开**：Skill 用例生成；黄金集 / Loop / Case 评测；MidScene；**Artemis + Skydive** 端到端全自动化
+- **Agent 评测**：排障 / 素材 Agent 评测集与指标；GraphRAG（BGE/FAISS/BM25/图）；Qwen 多模态；LangChain / Coze / Dify
 - **工程与业务**：Java / Spring Boot；SQL / Hive / Redis；压测与链路追踪；金融 KYC；文心一言网盘/文库接入；SAP HANA Finance
 - **提效工具**：Cursor、Claude Code；了解 CodeBuddy / OpenClaw
 
