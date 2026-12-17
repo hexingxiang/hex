@@ -1,16 +1,16 @@
-# 贺星翔 · FDE工程师
+# 贺星翔 · AI 测评工程师
 
 13671106284 · hexingxiang2001@163.com · 上海 · 25 岁  
-目标：FDE工程师 / Forward Deployed Engineer / AI 落地  
+目标：AI 测评 / Agent Eval / LLM 应用效果评测  
 现职：滴滴 · 国际化金融 · 全栈工程师 · 巴西 KYC
 
-面向真实业务约束做 AI 落地（Echo + Delta）：滴滴全栈交付 Skill 测试工作流（黄金集 / Loop / MidScene+Artemis）；快手任 **Agent 评测工程师**，把排障 / 素材 Agent 评到可嵌生产；覆盖金融 KYC 强合规场景。
+专做 Agent / LLM 应用的效果评测与生产嵌入：建黄金集、定指标、Loop 迭代、嵌闸门。快手任 **Agent 评测工程师**（排障 / 素材 Agent）；滴滴交付 Skill 评测工作流（黄金集 / Loop / MidScene+Artemis）；覆盖金融 KYC 强合规场景。
 
 ## 工作经历
 
 ### 滴滴 · 国际化金融 · 全栈工程师｜2026.03 — 至今
-- **KYC**：对齐巴西监管与真实核验路径（证件/活体、驳回补件、人工复核）；覆盖通过/拒绝/复核分支，规则变化落到可测可回归链路。
-- **全栈落地**：端到端交付 Skill 工作流：UI/PRD/技术方案上传 → 用例与自动化 Case 生成 → 黄金集 / Loop / 质量评测 → 知识库；MidScene + Artemis 全自动 UI 执行。
+- **评测工程化**：端到端交付 Skill 工作流：UI/PRD/技术方案 → 用例与自动化 Case 生成 → 黄金集 / Loop / 质量评测 → 知识库；MidScene + Artemis 全自动 UI 执行。
+- **强合规场景**：对齐巴西监管与真实核验路径（证件/活体、驳回补件、人工复核）；通过/拒绝/复核分支可测可回归，降低误拦/漏放。
 
 ### 快手 · 增长工程研发部 · Agent 评测工程师｜2023.07 — 2026.02 · 北京
 - **Agent 评测**：主责排障 Agent / 素材评测 Agent 的效果评测与生产嵌入（任务成功率、误拦/漏拦、边界 case）；召回 **1000+**，回传异常 **300+**。
@@ -22,12 +22,12 @@
 ### SAP · HANA Finance · 实习生｜2022.05 — 2022.09
 保时捷财务交付支持：总账 / 应收应付 / 结账与主数据；对齐客户规则与配置差异，协助需求澄清与场景验证。
 
-## 项目经历
+## 项目经历（对齐 AI 测评闭环）
 
-### 滴滴 · Skill 驱动的测试工作流重塑｜2026.03 — 至今
+### 滴滴 · Skill 驱动的评测工作流｜2026.03 — 至今
 - **输入与生成**：解析 UI / PRD / 技术方案等多模态资产，Skill 自动生成测试用例与自动化 Case，并按业务对象沉淀知识库。
 - **评测闭环**：构建黄金集，Loop 迭代 Case 质量（覆盖率、可执行性、误报漏报）；输出可回归的评测报告。
-- **自动执行**：基于 **MidScene** + **Artemis** 做 AI UI 自动化，打通「生成 → 评测 → 执行 → 回流」，支撑 KYC 通过/拒绝/复核分支回归。
+- **自动执行**：基于 **MidScene** + **Artemis** 做 AI UI 自动化，打通「生成 → 评测 → 执行 → 回流」，支撑 KYC 分支回归。
 
 ### 广告投放平台 · Agent 评测（排障 + 素材 Agent，主 S）｜2024.03 — 2026.02
 - **排障 Agent**：BGE / FAISS + BM25 + 图库拓扑构建 GraphRAG 助手；定义召回准确、根因命中、可操作性等评测维度并嵌生产（召回 **1000+**，回传异常 **300+**）。
@@ -37,10 +37,10 @@
 - **压测与止血**：数据构造降人力约 **70%**；百万 QPS 下定位接口抖动（50ms→800ms / 成功率 65%）并 Trace 止血；逃生与故障注入演练。
 
 ## 专业技能
-- **FDE 落地**：需求澄清 → POC → 生产嵌入；Skill / Agent 编排；黄金集 / Loop / Eval；MidScene + Artemis
-- **Agent 评测**：排障 / 素材 Agent 评测集与指标；GraphRAG（BGE/FAISS/BM25/图）；Qwen 多模态；LangChain / Coze / Dify；了解 MCP
-- **工程与业务**：Java / Spring Boot；SQL / Hive / Redis；压测与链路追踪；金融 KYC；文心一言网盘/文库接入；SAP HANA Finance
-- **提效工具**：Cursor、Claude Code；了解 CodeBuddy / OpenClaw
+- **LLM 评测**：黄金集构建与维护；任务成功率 / 误拦漏拦 / 边界 case；RAG 召回与根因命中；多模态风险标签；评测报告与回归闸门
+- **评测工程**：Skill 生成 Case → Loop 迭代 → MidScene + Artemis 自动执行回流；生产嵌入与在线监控
+- **技术栈**：GraphRAG（BGE/FAISS/BM25/图）；Qwen 多模态；LangChain / Coze / Dify；了解 MCP；Java / Spring Boot；SQL / Hive / Redis
+- **业务工具**：金融 KYC；广告外投；文心一言产品接入；Cursor / Claude Code；了解 CodeBuddy / OpenClaw
 
 ## 教育
 大同大学 · 智能科学与技术（本科）· 2019.09 — 2023.07
